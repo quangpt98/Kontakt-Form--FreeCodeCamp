@@ -1,0 +1,40 @@
+.form-container {
+  display: block;
+  background-color: midnightblue;
+  color: whitesmoke;
+  padding: 10px 20px;
+  border-radius: 10px;
+  width: 500px;
+  margin: auto;
+}
+h2{
+  text-align: center;
+}
+label{
+  margin: 10px 0;
+  font-size: 1.2rem;
+  color: whitesmoke;
+
+}
+textarea {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+input{
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+button{
+  background-color: royalblue;
+  font-size: 1.3rem;
+  color: whitesmoke;
+  border-radius: 5px;
+  display:block;
+  margin: auto
+}
+button:hover {
+  background-color: #ffffff1a;
+}
+
